@@ -36,7 +36,7 @@ one real stream and a set of simulations.
 ## How the comparison was run
 
 **Data.** The Elec2 electricity-price dataset ([OpenML 151, version
-1](https://www.openml.org/d/151), MD5 `8ca97867d960ae029ae3a9ac2c923d34`):
+1](https://www.openml.org/search?type=data&id=151), MD5 `8ca97867d960ae029ae3a9ac2c923d34`):
 45,312 half-hourly records, used in time order.
 
 1. **Base model.** A logistic regression is fit on the first 20% and then
