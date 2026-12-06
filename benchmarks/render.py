@@ -20,7 +20,7 @@ POLICIES = {
 }
 
 
-def label(name):
+def label(name: str) -> str:
     """Turn a benchmark configuration name into a readable method name.
 
     Args:
