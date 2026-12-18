@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "streamcal"
 version = "0.2.0"
-description = "Bounded-memory isotonic calibration for probability streams"
+description = "Keep a deployed model's probabilities calibrated as outcomes arrive, without storing prediction history"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -38,6 +38,7 @@ Homepage = "https://github.com/finite-sample/streamcal"
 Repository = "https://github.com/finite-sample/streamcal"
 Documentation = "https://finite-sample.github.io/streamcal/"
 Issues = "https://github.com/finite-sample/streamcal/issues"
+Changelog = "https://github.com/finite-sample/streamcal/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 evaluation = [
