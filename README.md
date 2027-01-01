@@ -190,9 +190,9 @@ MIT
 
 ## 🔗 Adjacent Repositories
 
-- [finite-sample/calibre](https://github.com/finite-sample/calibre) — Advanced Calibration Models
-- [finite-sample/rank-preserving-calibration](https://github.com/finite-sample/rank-preserving-calibration) — Rank preserving calibration of multiclass prob.
-- [finite-sample/onlinerake](https://github.com/finite-sample/onlinerake) — Online raking with SGD or MWU
+- [finite-sample/calibre](https://github.com/finite-sample/calibre) — Calibrate classifier probabilities in Python while keeping more distinct scores than isotonic regression; Brier and ECE checks
+- [finite-sample/rank-preserving-calibration](https://github.com/finite-sample/rank-preserving-calibration) — Adjust multiclass probabilities to match known class totals without reversing rankings within a class
+- [finite-sample/onlinerake](https://github.com/finite-sample/onlinerake) — Raking \(survey weighting to population margins\) on streaming data in fixed memory
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
