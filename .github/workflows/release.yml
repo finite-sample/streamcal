@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   release:
-    uses: gojiplus/py-canon/.github/workflows/reusable-release.yml@2b49ed1d0247937784b29db8e20b60ca7c76f8a5 # v1.9.1
+    uses: gojiplus/py-canon/.github/workflows/reusable-release.yml@6e89b2c33a453b617cbdde9c3d65b163694ab53e # v1.10.0
     permissions:
       contents: write
       id-token: write
