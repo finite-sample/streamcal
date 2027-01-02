@@ -180,7 +180,7 @@ make ci
 make evidence
 ```
 
-`make ci-docker` runs the same checks in standard Python 3.12 and 3.14 images.
+`make ci-docker` runs the same checks in standard Python 3.14 and 3.15 images.
 
 ## License
 
